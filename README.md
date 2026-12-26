@@ -1,32 +1,73 @@
 <div align="center">
 
-# Hi, I'm Ahmad Komail 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Ahmad%20Komail&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" alt="Ahmad Komail">
 
-**IT student at NUTECH University**
-
-I build things to learn and for fun: websites, tools, games, or whatever idea comes next.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=IT+student+at+NUTECH+University;Today+a+website...;Tomorrow+maybe+a+game;Next%2C+a+tool+for+everyone;Building+to+learn+and+for+fun" alt="What I build">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://zafarikomail-cmd.github.io)
+[![Showcase](https://img.shields.io/badge/Showcase-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zafarikomail-cmd/showcase)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zafarikomail@gmail.com)
 
 </div>
 
----
+```js
+const me = {
+  name: "Ahmad Komail",
+  status: "IT student, not a professional developer",
+  builds: ["websites", "tools", "maybe games"],
+  nextProject: "whatever idea arrives next 💡"
+};
+```
 
-## 🚀 Projects
+## 🧭 Pick your door
+*Click one to open it.*
 
-| Project | What it does | Links |
+<details open>
+<summary><b>⭐ Used by real people</b></summary>
+<br>
+
+| Project | What it is | Links |
 |---|---|---|
-| ⏱️ **TimeTrack** | Tracks a team's working hours across projects. In real use, source is private | [Details](https://github.com/zafarikomail-cmd/showcase/tree/main/timetrack) |
-| 📚 **Vocal Academy** | English lessons up to TOEFL level for Afghan women, in English, Dari and Pashto, with offline support | [Code](https://github.com/zafarikomail-cmd/Vocal-Academy) · [Live demo](https://vocal-academy.pages.dev) |
-| 💬 **NUChat** | Messenger for NUTECH students | [Code](https://github.com/zafarikomail-cmd/NUChat) |
-| 🖼️ **NUTECH Vault** | A place to share and keep campus photos and events | [Code](https://github.com/zafarikomail-cmd/nutech-vault) · [Live demo](https://nutech-vault.pages.dev) |
-| 📊 **GradeFlow** | Tracks grades, attendance and GPA in the browser | [Code](https://github.com/zafarikomail-cmd/Grade-FLow) · [Live demo](https://grade-flow.pages.dev) |
-| 🍽️ **Food-Bridge** | Connects food donors with people who need food | [Code](https://github.com/zafarikomail-cmd/Food-Bridge) · [Live demo](https://food-bridge-25e.pages.dev) |
-| 🌐 **VERSIFX** | Static company website | [Code](https://github.com/zafarikomail-cmd/VERSIFX) |
-| 🔍 **Assignment AI Detector** | First-semester project that guesses whether text looks AI-written | [Code](https://github.com/zafarikomail-cmd/assignment-ai-detector) · [Live demo](https://zafarikomail-cmd.github.io/assignment-ai-detector/) |
+| ⏱️ **TimeTrack** | Team working hours. Source is private | [📖 Details](https://github.com/zafarikomail-cmd/showcase/tree/main/timetrack) |
 
-👉 **[See project write-ups and screenshots in my Showcase](https://github.com/zafarikomail-cmd/showcase)**
+</details>
+
+<details>
+<summary><b>🎓 Learning and student life</b></summary>
+<br>
+
+| Project | What it is | Links |
+|---|---|---|
+| 📚 **Vocal Academy** | English learning for Afghan women, up to TOEFL level | [▶️ Try](https://vocal-academy.pages.dev) · [💻 Code](https://github.com/zafarikomail-cmd/Vocal-Academy) |
+| 📊 **GradeFlow** | Grades, attendance and GPA tracker | [▶️ Try](https://grade-flow.pages.dev) · [💻 Code](https://github.com/zafarikomail-cmd/Grade-FLow) |
+| 🔍 **AI Detector** | First-semester project that guesses if text looks AI-written | [▶️ Try](https://zafarikomail-cmd.github.io/assignment-ai-detector/) · [💻 Code](https://github.com/zafarikomail-cmd/assignment-ai-detector) |
+
+</details>
+
+<details>
+<summary><b>🤝 People and community</b></summary>
+<br>
+
+| Project | What it is | Links |
+|---|---|---|
+| 💬 **NUChat** | Chat for NUTECH students | [💻 Code](https://github.com/zafarikomail-cmd/NUChat) |
+| 🖼️ **NUTECH Vault** | Campus photos and memories | [▶️ Try](https://nutech-vault.pages.dev) · [💻 Code](https://github.com/zafarikomail-cmd/nutech-vault) |
+| 🍽️ **Food-Bridge** | Connects spare food with people who need it | [▶️ Try](https://food-bridge-25e.pages.dev) · [💻 Code](https://github.com/zafarikomail-cmd/Food-Bridge) |
+| 🧭 **Vision Forge** | Website for a leadership initiative | [▶️ Try](https://visionforgeafg.org) · [💻 Code](https://github.com/zafarikomail-cmd/Vision-Forge) |
+| 🎨 **Afghan Culture Day** | Heritage gallery page | [💻 Code](https://github.com/zafarikomail-cmd/Culture-Day) |
+
+</details>
+
+<details>
+<summary><b>🌐 Websites</b></summary>
+<br>
+
+| Project | What it is | Links |
+|---|---|---|
+| 🏢 **VERSIFX** | Business website | [💻 Code](https://github.com/zafarikomail-cmd/VERSIFX) |
+| 🙋 **My Portfolio** | My personal site | [▶️ Try](https://zafarikomail-cmd.github.io) · [💻 Code](https://github.com/zafarikomail-cmd/zafarikomail-cmd.github.io) |
+
+</details>
 
 ## 🛠️ Tools I've Used
 
@@ -47,3 +88,5 @@ Backend development · AI integrations · React · Networking and cybersecurity 
 - **UniAthena / Cambridge International Qualifications:** Cyber Attacks and Threats, Cyber Crimes, Machine Learning Algorithms
 
 </details>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer" width="100%" alt="">
