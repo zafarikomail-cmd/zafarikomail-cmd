@@ -17,12 +17,16 @@ I build things to learn and for fun: websites, tools, games, or whatever idea co
 
 | Project | What it does | Links |
 |---|---|---|
+| ⏱️ **TimeTrack** | Tracks a team's working hours across projects. In real use, source is private | [Details](https://github.com/zafarikomail-cmd/showcase/tree/main/timetrack) |
 | 📚 **Vocal Academy** | English lessons up to TOEFL level for Afghan women, in English, Dari and Pashto, with offline support | [Code](https://github.com/zafarikomail-cmd/Vocal-Academy) · [Live demo](https://vocal-academy.pages.dev) |
 | 💬 **NUChat** | Messenger for NUTECH students | [Code](https://github.com/zafarikomail-cmd/NUChat) |
 | 🖼️ **NUTECH Vault** | A place to share and keep campus photos and events | [Code](https://github.com/zafarikomail-cmd/nutech-vault) · [Live demo](https://nutech-vault.pages.dev) |
 | 📊 **GradeFlow** | Tracks grades, attendance and GPA in the browser | [Code](https://github.com/zafarikomail-cmd/Grade-FLow) · [Live demo](https://grade-flow.pages.dev) |
 | 🍽️ **Food-Bridge** | Connects food donors with people who need food | [Code](https://github.com/zafarikomail-cmd/Food-Bridge) · [Live demo](https://food-bridge-25e.pages.dev) |
 | 🌐 **VERSIFX** | Static company website | [Code](https://github.com/zafarikomail-cmd/VERSIFX) |
+| 🔍 **Assignment AI Detector** | First-semester project that guesses whether text looks AI-written | [Code](https://github.com/zafarikomail-cmd/assignment-ai-detector) · [Live demo](https://zafarikomail-cmd.github.io/assignment-ai-detector/) |
+
+👉 **[See project write-ups and screenshots in my Showcase](https://github.com/zafarikomail-cmd/showcase)**
 
 ## 🛠️ Tools I've Used
 
