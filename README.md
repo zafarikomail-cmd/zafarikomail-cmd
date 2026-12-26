@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Ahmad%20Komail&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" alt="Ahmad Komail">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Ahmad%20Komail%20Zafari&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" alt="Ahmad Komail">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=IT+student+at+NUTECH+University;Today+a+website...;Tomorrow+maybe+a+game;Next%2C+a+tool+for+everyone;Building+to+learn+and+for+fun" alt="What I build">
 
