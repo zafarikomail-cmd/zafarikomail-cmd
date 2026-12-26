@@ -2,9 +2,9 @@
 
 # Ahmad Komail Zafari
 
-### Doing Anything Just To Learn 
+### IT Student · Building things to learn and for fun
 
-I build and deploy web apps that solve real problems for real users, with a focus on clean UI, reliable backend logic, and security. Before university I worked in TV broadcast master control.
+I'm not a professional developer. I make small web projects because I enjoy it and want to learn. Before university I worked in TV broadcast master control.
 
 [![Email](https://img.shields.io/badge/Email-zafarikomail%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zafarikomail@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmad%20Komail%20Zafari-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-komail-zafari)
@@ -16,17 +16,16 @@ I build and deploy web apps that solve real problems for real users, with a focu
 
 ## About Me
 
-I'm a full-stack developer from Afghanistan, studying Information Technology on a merit scholarship at NUTECH University in Islamabad. I build practical apps for education, productivity, and community impact, and I'm growing my skills in cybersecurity and networking.
+I'm from Afghanistan and study Information Technology on a merit scholarship at NUTECH University in Islamabad. I'm also learning about cybersecurity and networking.
 
 - 🎓 BS IT student at NUTECH University
 - 🔐 Studying security and networking (Cisco, ISC2, Infosec courses)
 - 📺 Previously a playout operator and video editor at Tamadon Television, Kabul
 - 🌍 Founder of the Afghan student community at NUTECH
-- 💼 Open to internships, freelance projects, and collaborations
 
 ---
 
-## Tech Stack
+## Tools I've Used in My Projects
 
 ### Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -50,17 +49,16 @@ I'm a full-stack developer from Afghanistan, studying Information Technology on 
 
 ---
 
-## Featured Projects
+## Learning Projects
 
-| Project | Description | Stack | Live |
+| Project | What it does | Stack | Live |
 |---|---|---|---|
-| **[TimeTrack](https://github.com/zafarikomail-cmd/timetrack)** | Real-time employee time tracking with admin dashboards, charts, presence tracking, and export. | JavaScript, Node.js, Supabase | [Open](https://timetrack-3g9a.onrender.com) |
-| **[Vocal Academy](https://github.com/zafarikomail-cmd/Vocal-Academy)** | Trilingual PWA (English, Dari, Pashto) teaching English from beginner to TOEFL for Afghan women, with offline support. | JavaScript, PWA, Supabase | [Open](https://vocal-academy.pages.dev) |
-| **[NUTECH Vault](https://github.com/zafarikomail-cmd/nutech-vault)** | University memory platform where students, faculty, and alumni share and preserve campus photos and events. OTP sign-in, real-time search, cloud photo storage. | JavaScript, Supabase | [Open](https://nutech-vault.pages.dev) |
-| **[Grade-Flow](https://github.com/zafarikomail-cmd/Grade-FLow)** | Semester tracker for grades, attendance, and GPA. Runs fully in the browser, no login or backend. | JavaScript | [Open](https://grade-flow.pages.dev) |
-| **[AI Detector](https://github.com/zafarikomail-cmd/First-Semester-ICAT-Project-Assignment_AI_Detector)** | Heuristic linguistic analysis that estimates whether academic text is AI-generated, using a Node.js backend and the Gemini API. | JavaScript, Node.js | [Open](https://ai-detector.pages.dev) |
-| **[Food-Bridge](https://github.com/zafarikomail-cmd/Food-Bridge)** | Connects food donors with communities in need to reduce waste and improve access. | JavaScript | [Open](https://food-bridge-25e.pages.dev) |
-| **[Vision Forge](https://github.com/zafarikomail-cmd/Vision-Forge)** | Creative web showcase on a custom domain, highlighting UI experiments. | HTML, CSS | [Open](https://visionforgeafg.org) |
+| **[Vocal Academy](https://github.com/zafarikomail-cmd/Vocal-Academy)** | Trilingual PWA (English, Dari, Pashto) teaching English up to TOEFL level for Afghan women, with offline support. | JavaScript, PWA, Supabase | [Open](https://vocal-academy.pages.dev) |
+| **[NUChat](https://github.com/zafarikomail-cmd/NUChat)** | Messenger for NUTECH University students. | JavaScript, Supabase | — |
+| **[NUTECH Vault](https://github.com/zafarikomail-cmd/nutech-vault)** | Platform for sharing and preserving campus photos and events. | JavaScript, Supabase | [Open](https://nutech-vault.pages.dev) |
+| **[GradeFlow](https://github.com/zafarikomail-cmd/Grade-FLow)** | Tracks grades, attendance and GPA entirely in the browser. | JavaScript | [Open](https://grade-flow.pages.dev) |
+| **[Food-Bridge](https://github.com/zafarikomail-cmd/Food-Bridge)** | Connects food donors with recipients to reduce waste. | JavaScript | [Open](https://food-bridge-25e.pages.dev) |
+| **[VERSIFX](https://github.com/zafarikomail-cmd/VERSIFX)** | Static, dependency-free corporate website. | HTML, CSS, JavaScript | — |
 
 ---
 
@@ -74,18 +72,15 @@ I'm a full-stack developer from Afghanistan, studying Information Technology on 
 
 ---
 
-## Current Focus
+## Currently Learning
 
-- Building full-stack apps with clean architecture and secure authentication
-- Learning React and backend patterns
-- Deepening networking and cybersecurity skills through hands-on practice
-- Contributing to projects with real social impact
+- Backend development and AI integrations
+- React
+- Networking and cybersecurity basics
 
 ---
 
 <div align="center">
-
-**Open to internships, freelance work, and collaborations.**
 
 [Portfolio](https://zafarikomail-cmd.github.io) · [Email](mailto:zafarikomail@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmad-komail-zafari)
 
