@@ -12,7 +12,7 @@
 
 ```js
 const me = {
-  name: "Ahmad Komail",
+  name: "Ahmad Komail Zafari",
   status: "IT student, not a professional developer",
   builds: ["websites", "tools", "maybe games"],
   nextProject: "whatever idea arrives next 💡"
