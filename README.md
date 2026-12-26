@@ -2,7 +2,7 @@
 
 # Ahmad Komail Zafari
 
-### Full-Stack Web Developer • IT Student • Cybersecurity Learner
+### Doing Anything Just To Learn 
 
 I build and deploy web apps that solve real problems for real users, with a focus on clean UI, reliable backend logic, and security. Before university I worked in TV broadcast master control.
 
