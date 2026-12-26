@@ -4,10 +4,9 @@
 
 ### IT Student · Building things to learn and for fun
 
-I'm not a professional developer. I make small web projects because I enjoy it and want to learn. Before university I worked in TV broadcast master control.
+I'm not a professional developer. I just like making things.
 
 [![Email](https://img.shields.io/badge/Email-zafarikomail%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zafarikomail@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmad%20Komail%20Zafari-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-komail-zafari)
 [![Portfolio](https://img.shields.io/badge/Portfolio-zafarikomail--cmd.github.io-000000?style=for-the-badge&logo=github&logoColor=white)](https://zafarikomail-cmd.github.io)
 
 </div>
@@ -16,12 +15,7 @@ I'm not a professional developer. I make small web projects because I enjoy it a
 
 ## About Me
 
-I'm from Afghanistan and study Information Technology on a merit scholarship at NUTECH University in Islamabad. I'm also learning about cybersecurity and networking.
-
-- 🎓 BS IT student at NUTECH University
-- 🔐 Studying security and networking (Cisco, ISC2, Infosec courses)
-- 📺 Previously a playout operator and video editor at Tamadon Television, Kabul
-- 🌍 Founder of the Afghan student community at NUTECH
+I'm an IT student at NUTECH University. I build things to learn and for fun: websites, tools, games, or whatever idea comes to mind next.
 
 ---
 
@@ -82,6 +76,6 @@ I'm from Afghanistan and study Information Technology on a merit scholarship at 
 
 <div align="center">
 
-[Portfolio](https://zafarikomail-cmd.github.io) · [Email](mailto:zafarikomail@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmad-komail-zafari)
+[Portfolio](https://zafarikomail-cmd.github.io) · [Email](mailto:zafarikomail@gmail.com)
 
 </div>
