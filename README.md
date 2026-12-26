@@ -4,7 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=IT+student+at+NUTECH+University;Today+a+website...;Tomorrow+maybe+a+game;Next%2C+a+tool+for+everyone;Building+to+learn+and+for+fun" alt="What I build">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://zafarikomail-cmd.github.io)
 [![Showcase](https://img.shields.io/badge/Showcase-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zafarikomail-cmd/showcase)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zafarikomail@gmail.com)
 
@@ -65,7 +64,6 @@ const me = {
 | Project | What it is | Links |
 |---|---|---|
 | 🏢 **VERSIFX** | Business website | [💻 Code](https://github.com/zafarikomail-cmd/VERSIFX) |
-| 🙋 **My Portfolio** | My personal site | [▶️ Try](https://zafarikomail-cmd.github.io) · [💻 Code](https://github.com/zafarikomail-cmd/zafarikomail-cmd.github.io) |
 
 </details>
 
