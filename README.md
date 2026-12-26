@@ -1,62 +1,40 @@
 <div align="center">
 
-# Ahmad Komail Zafari
+# Hi, I'm Ahmad Komail 👋
 
-### IT Student · Building things to learn and for fun
+**IT student at NUTECH University**
 
-I'm not a professional developer. I just like making things.
+I build things to learn and for fun: websites, tools, games, or whatever idea comes next.
 
-[![Email](https://img.shields.io/badge/Email-zafarikomail%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zafarikomail@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-zafarikomail--cmd.github.io-000000?style=for-the-badge&logo=github&logoColor=white)](https://zafarikomail-cmd.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://zafarikomail-cmd.github.io)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zafarikomail@gmail.com)
 
 </div>
 
 ---
 
-## About Me
+## 🚀 Projects
 
-I'm an IT student at NUTECH University. I build things to learn and for fun: websites, tools, games, or whatever idea comes to mind next.
+| Project | What it does | Links |
+|---|---|---|
+| 📚 **Vocal Academy** | English lessons up to TOEFL level for Afghan women, in English, Dari and Pashto, with offline support | [Code](https://github.com/zafarikomail-cmd/Vocal-Academy) · [Live demo](https://vocal-academy.pages.dev) |
+| 💬 **NUChat** | Messenger for NUTECH students | [Code](https://github.com/zafarikomail-cmd/NUChat) |
+| 🖼️ **NUTECH Vault** | A place to share and keep campus photos and events | [Code](https://github.com/zafarikomail-cmd/nutech-vault) · [Live demo](https://nutech-vault.pages.dev) |
+| 📊 **GradeFlow** | Tracks grades, attendance and GPA in the browser | [Code](https://github.com/zafarikomail-cmd/Grade-FLow) · [Live demo](https://grade-flow.pages.dev) |
+| 🍽️ **Food-Bridge** | Connects food donors with people who need food | [Code](https://github.com/zafarikomail-cmd/Food-Bridge) · [Live demo](https://food-bridge-25e.pages.dev) |
+| 🌐 **VERSIFX** | Static company website | [Code](https://github.com/zafarikomail-cmd/VERSIFX) |
 
----
+## 🛠️ Tools I've Used
 
-## Tools I've Used in My Projects
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+## 🌱 Learning Now
 
-### Backend & Data
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+Backend development · AI integrations · React · Networking and cybersecurity basics
 
-### Tools & Deployment
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-### Currently Learning
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-
----
-
-## Learning Projects
-
-| Project | What it does | Stack | Live |
-|---|---|---|---|
-| **[Vocal Academy](https://github.com/zafarikomail-cmd/Vocal-Academy)** | Trilingual PWA (English, Dari, Pashto) teaching English up to TOEFL level for Afghan women, with offline support. | JavaScript, PWA, Supabase | [Open](https://vocal-academy.pages.dev) |
-| **[NUChat](https://github.com/zafarikomail-cmd/NUChat)** | Messenger for NUTECH University students. | JavaScript, Supabase | — |
-| **[NUTECH Vault](https://github.com/zafarikomail-cmd/nutech-vault)** | Platform for sharing and preserving campus photos and events. | JavaScript, Supabase | [Open](https://nutech-vault.pages.dev) |
-| **[GradeFlow](https://github.com/zafarikomail-cmd/Grade-FLow)** | Tracks grades, attendance and GPA entirely in the browser. | JavaScript | [Open](https://grade-flow.pages.dev) |
-| **[Food-Bridge](https://github.com/zafarikomail-cmd/Food-Bridge)** | Connects food donors with recipients to reduce waste. | JavaScript | [Open](https://food-bridge-25e.pages.dev) |
-| **[VERSIFX](https://github.com/zafarikomail-cmd/VERSIFX)** | Static, dependency-free corporate website. | HTML, CSS, JavaScript | — |
-
----
-
-## Certifications
+<details>
+<summary><b>📜 Courses and certificates</b></summary>
+<br>
 
 - **Cisco (Coursera):** Threat Analysis, Network Security
 - **(ISC)² (Coursera):** Security Concepts and Practices
@@ -64,18 +42,4 @@ I'm an IT student at NUTECH University. I build things to learn and for fun: web
 - **Cisco Networking Academy:** Operating Systems Basics
 - **UniAthena / Cambridge International Qualifications:** Cyber Attacks and Threats, Cyber Crimes, Machine Learning Algorithms
 
----
-
-## Currently Learning
-
-- Backend development and AI integrations
-- React
-- Networking and cybersecurity basics
-
----
-
-<div align="center">
-
-[Portfolio](https://zafarikomail-cmd.github.io) · [Email](mailto:zafarikomail@gmail.com)
-
-</div>
+</details>
